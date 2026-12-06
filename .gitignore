@@ -1,7 +1,17 @@
-data_synthetic/
-__pycache__/
-*.pkl
+﻿# environment and caches
 .venv/
-print/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+
+# videos and big files (they are on Google Drive)
 *.mp4
 *.webm
+*.mov
+*.avi
+*.pkl
+
+# test and print files
+data_synthetic/
+print/
