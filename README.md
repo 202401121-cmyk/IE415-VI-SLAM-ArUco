@@ -6,10 +6,6 @@ An iPhone records video and motion sensors (gyroscope and accelerometer) from a 
 processes the recording offline. ArUco markers on the walls give absolute position fixes, so the walking drift
 of inertial-only estimation is corrected, and the markers are mapped at the same time (SLAM).
 
-## Links
-* **Dataset and demo videos (Google Drive):** https://drive.google.com/drive/folders/1ct3Im7cInbN3sJlWNLGAvnk9-T2VBdVV?usp=sharing
-* **Code (GitHub):** https://github.com/202401121-cmyk/IE415-VI-SLAM-ArUco
-
 The raw videos are large, so they are on Drive and not in this repository. Download the run folders from Drive and
 put them in `data/runs/` (each folder has `video.mp4`, `imu.csv`, `meta.yaml`).
 
@@ -72,6 +68,9 @@ Each processed run writes to `data/runs/<run>/results/`: `trajectory.png`, `metr
 Reused libraries: OpenCV (ArUco, PnP, KLT, essential matrix, calibration), NumPy, SciPy, Streamlit, cryptography.
 Written for this project: phone recorder, time sync, gyroscope axis check, odometry, EKF, graph residuals,
 evaluation, interface.
+
+## Links
+* **Dataset and demo videos (Google Drive):** https://drive.google.com/drive/folders/1ct3Im7cInbN3sJlWNLGAvnk9-T2VBdVV?usp=sharing
 
 ## Limitations
 Planar floor motion; walk the way the camera points; distance depends on step length (or walking speed when steps
