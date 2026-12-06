@@ -1,0 +1,4 @@
+mode,path_m,marker_spread_m,marker_free_max_s,alignment,marker_map_err_m
+baseline,7.0,0.366,1.9,same start pose as SLAM,
+slam,7.0,0.013,1.9,SE(2) on 6 surveyed markers,0.587
+anchored,7.0,0.035,1.9,none (map in room frame),

@@ -1,0 +1,3 @@
+mode,path_m,marker_spread_m,marker_free_max_s,alignment
+baseline,10.0,0.179,12.7,same start pose as SLAM
+slam,10.0,0.011,12.7,start frame (no ground truth)

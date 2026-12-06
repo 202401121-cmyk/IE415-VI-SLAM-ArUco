@@ -1,0 +1,7 @@
+data_synthetic/
+__pycache__/
+*.pkl
+.venv/
+print/
+*.mp4
+*.webm

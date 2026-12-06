@@ -1,0 +1,8 @@
+opencv-contrib-python>=4.8
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+pyyaml>=6
+streamlit>=1.40
+cryptography>=41

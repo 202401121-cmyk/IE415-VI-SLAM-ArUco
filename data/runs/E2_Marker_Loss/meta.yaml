@@ -1,0 +1,16 @@
+axes_checked_with_video: true
+axis_video_correlation:
+- 0.889
+- 0.078
+gyro_axis_order:
+- 0
+- 1
+- 2
+gyro_axis_scores:
+- 0.387
+- 0.085
+source: browser recorder
+sync_score: 0.709
+time_offset_s: -0.03
+up_sign: 1
+video: video.mp4

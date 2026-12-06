@@ -1,0 +1,40 @@
+{
+  "time_offset_s": -0.025,
+  "sync_score": 0.804,
+  "up_sign": 1,
+  "orientation": "landscape_top_left",
+  "imu_rate_hz": 58.8,
+  "gyro_bias": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "steps": 7,
+  "walked_m": 7.0,
+  "vision_yaw_intervals": 22,
+  "distance_method": "time",
+  "walking_s": 23.8,
+  "frames": 952,
+  "frames_with_marker": 630,
+  "walk_warning": "Steps were too weak to count (7 in 23.8 s of walking), so distance = walking time x speed_mps (0.3 m/s). Measure your speed and set it in config.yaml.",
+  "baseline": {},
+  "slam": {
+    "updates": 98,
+    "gated_out": 0,
+    "first_fix_s": 0.0,
+    "iterations": 23,
+    "converged": true,
+    "marker_factors": 104
+  },
+  "anchored": {
+    "updates": 43,
+    "gated_out": 61,
+    "first_fix_s": 0.0,
+    "iterations": 34,
+    "converged": true,
+    "marker_factors": 104,
+    "map": "survey"
+  },
+  "heading_net_deg": 374,
+  "runtime_s": 8.1
+}
